@@ -1,0 +1,26 @@
+dependencies:
+  # 基础 IDF 版本要求
+  idf: ">=5.5"
+
+  # LVGL 核心库
+  # 注意：esp_lvgl_adapter v0.2.0+ 使用了 v9.4+ 的新 API，
+  # 所以必须使用 ^9.4 避免编译报错
+  lvgl/lvgl: "^9.4"
+
+  # 乐鑫官方适配层
+  # v0.2.0 是适配 IDF 5.5 和 P4 高分辨率特性的关键版本
+  espressif/esp_lvgl_adapter: "^0.2.0"
+
+  # USB MSC 功能 (建议补全命名空间 espressif/)
+  espressif/usb_host_msc: "*"
+
+  # OTA 功能
+  espressif/esp_msc_ota: "*"
+
+  # 媒体播放功能 (使用 * 获取最新版通常没问题)
+  espressif/esp_codec_dev: "*"
+
+  # JSON 解析 (IDF 5.5/6.0 建议使用组件版)
+  espressif/cjson: "^1.7"
+  
+  espressif/avi_player: =*

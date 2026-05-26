@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "UI",
+			"path": ".",
+		},
+		{
+			"path": "../Components/core.subboard"
+		},
+		{
+			"path": "../Components/core.keypad"
+		},
+		{
+			"path": "/Users/qs/esp/v5.5.3/esp-idf/Components/esp_lcd"
+		},
+		
+	]
+
+}
+
+
